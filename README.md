@@ -26,3 +26,4 @@ This starter provides USB ADB discovery, USB permission request, ADB connection,
 
 Use only with devices you own or are authorized to administer. ADB commands can change device state. The target's explicit USB debugging authorization is required.
 # usbcontrol
+# usbcontrol
