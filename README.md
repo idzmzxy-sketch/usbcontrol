@@ -25,3 +25,4 @@ Android-to-Android ADB-over-USB starter app.
 This starter provides USB ADB discovery, USB permission request, ADB connection, device information and basic navigation key events. It does **not** yet include live video mirroring, touch-coordinate streaming, audio, or a file-browser UI. Those require a separate screen-streaming/control layer (for example, a compatible scrcpy server/client integration) and hardware testing.
 
 Use only with devices you own or are authorized to administer. ADB commands can change device state. The target's explicit USB debugging authorization is required.
+# usbcontrol
